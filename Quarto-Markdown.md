@@ -23,3 +23,5 @@ contents of other column
 
 ::::
 ```
+
+Note that the width of each individual column can be adjusted, e.g. 70/30, as long as the sum is 100% (or less).
