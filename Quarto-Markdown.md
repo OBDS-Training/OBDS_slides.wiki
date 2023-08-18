@@ -2,6 +2,10 @@
 
 ```md
 ## Slide title
+
+### Smaller title
+
+#### Even smaller title
 ```
 
 ## Columns
