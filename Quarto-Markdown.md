@@ -35,3 +35,8 @@ Note that the width of each individual column can be adjusted, e.g. 70/30, as lo
 This text will be centered horizontally.
 :::
 ```
+
+## External links
+
+- [Quarto presentations](https://quarto.org/docs/presentations/)
+- [Quarto revealjs](https://quarto.org/docs/presentations/revealjs/)
