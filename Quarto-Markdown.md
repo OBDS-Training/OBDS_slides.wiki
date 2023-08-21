@@ -30,6 +30,8 @@ Note that the width of each individual column can be adjusted, e.g. 70/30, as lo
 
 ## Text
 
+To center text, use the syntax below.
+
 ```md
 ::: {style="text-align: center;"}
 This text will be centered horizontally.
@@ -38,6 +40,27 @@ This text will be centered horizontally.
 
 Consider using `## Slide Title {.smaller}` to reduce the size of text in a given slide.
 Documented [here](https://quarto.org/docs/presentations/revealjs/#content-overflow) in the Quarto documentation.
+
+```md
+## Slide Title {.smaller}
+
+Text in the slide will be downsized (including the output of code chunks).
+```
+
+## Figures
+
+Use chunk options to control the output size of figures, e.g.
+
+```md
+#| out-width: 700px
+#| out-height: 500px
+```
+
+Figures should generally be centered.
+
+```md
+#| fig-align: center
+```
 
 ## External links
 
