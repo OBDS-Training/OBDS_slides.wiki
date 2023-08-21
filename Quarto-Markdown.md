@@ -1,5 +1,7 @@
 ## Basics
 
+Remember that in QMD, a new slide starts with a title marked by two hashtags.
+
 ```md
 ## Slide title
 
