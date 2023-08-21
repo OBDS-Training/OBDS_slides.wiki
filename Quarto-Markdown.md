@@ -36,6 +36,9 @@ This text will be centered horizontally.
 :::
 ```
 
+Consider using `## Slide Title {.smaller}` to reduce the size of text in a given slide.
+Documented [here](https://quarto.org/docs/presentations/revealjs/#content-overflow) in the Quarto documentation.
+
 ## External links
 
 - [Quarto presentations](https://quarto.org/docs/presentations/)
