@@ -49,17 +49,17 @@ Text in the slide will be downsized (including the output of code chunks).
 
 ## Figures
 
+Generally, figures should be centered, unless there is a reason not to.
+
+```md
+#| fig-align: center
+```
+
 Use chunk options to control the output size of figures, e.g.
 
 ```md
 #| out-width: 700px
 #| out-height: 500px
-```
-
-Figures should generally be centered.
-
-```md
-#| fig-align: center
 ```
 
 ## External links
