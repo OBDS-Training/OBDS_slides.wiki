@@ -50,7 +50,7 @@ Text in the slide will be downsized (including the output of code chunks).
 Custom bits of text can be styled (e.g., color) using HTML `<span>`.
 
 ```html
-<span style="color:red;">**Red**</span>
+<span style="color:red;">Some text colored in red.</span>
 ```
 
 ## Figures
