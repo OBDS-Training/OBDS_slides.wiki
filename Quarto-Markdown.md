@@ -47,7 +47,7 @@ Documented [here](https://quarto.org/docs/presentations/revealjs/#content-overfl
 Text in the slide will be downsized (including the output of code chunks).
 ```
 
-Custome bits of text can be styled (e.g., color) using HTML `<span>`.
+Custom bits of text can be styled (e.g., color) using HTML `<span>`.
 
 ```html
 <span style="color:red;">**Red**</span>
