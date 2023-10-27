@@ -72,3 +72,17 @@ Use chunk options to control the output size of figures, e.g.
 
 - [Quarto presentations](https://quarto.org/docs/presentations/)
 - [Quarto revealjs](https://quarto.org/docs/presentations/revealjs/)
+
+## Fontawesome
+
+In the subdirectory of the lesson -- which must be a direct subdirectory from the root of the repository -- create a symbolic link to `../_extensions`, i.e.
+
+```
+lrwxr-xr-x@ 1 kevin  staff    14B Oct 27 16:02 _extensions -> ../_extensions
+```
+
+Then, in the `.qmd` files, use shortcodes as documented at <https://github.com/quarto-ext/fontawesome>, e.g.
+
+```qmd
+{{< fa brands r-project >}}
+```
