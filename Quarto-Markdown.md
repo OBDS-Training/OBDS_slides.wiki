@@ -86,3 +86,12 @@ Then, in the `.qmd` files, use shortcodes as documented at <https://github.com/q
 ```qmd
 {{< fa brands r-project >}}
 ```
+
+## Callout
+
+```qmd
+::: {.callout-note}
+Note that there are five types of callouts, including:
+`note`, `warning`, `important`, `tip`, and `caution`.
+:::
+```
