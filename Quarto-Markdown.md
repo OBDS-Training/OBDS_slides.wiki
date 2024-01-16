@@ -95,3 +95,6 @@ Note that there are five types of callouts, including:
 `note`, `warning`, `important`, `tip`, and `caution`.
 :::
 ```
+
+Source: <https://quarto.org/docs/authoring/callouts.html>
+
