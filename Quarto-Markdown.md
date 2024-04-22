@@ -98,3 +98,10 @@ Note that there are five types of callouts, including:
 
 Source: <https://quarto.org/docs/authoring/callouts.html>
 
+## Speaker notes
+
+```qmd
+::: {.notes}
+Speaker notes go here.
+:::
+```
